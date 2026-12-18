@@ -3,6 +3,15 @@
 **Course:** NLP Applications, M.Tech. in AIML, S1-26_AIMLCZG519  
 **Assignment:** Assignment 1 – PS-2
 
+**Group No.:** 183
+
+| Name | ID |
+| --- | --- |
+| RUSHIKESH KAILASH INAME | 2025aa05264 |
+| SACHIDANANDA C | 2025aa05391 |
+| RUDRESH DUTTA | 2025aa05420 |
+| S PRANEEL | 2025aa05486 |
+
 This Python application analyzes authentic public Twitter posts about United Airlines from a publicly available, openly licensed dataset. It uses a Groq-hosted large language model through an OpenAI-compatible API to classify sentiment, detect dominant emotion, extract themes and evidence, and assign confidence. It produces per-post JSON, an aggregate report, visualizations, and a log of prompts and raw model responses.
 
 ## Open dataset and attribution
